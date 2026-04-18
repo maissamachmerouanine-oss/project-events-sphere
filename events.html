@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Événements | EventSphere</title>
+    <link rel="icon" href="data:;base64,=">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Event<span>Sphere</span></div>
+        <nav class="nav">
+            <a href="index.html">Accueil</a>
+            <a href="events.html" class="active">Événements</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button class="burger" id="burger-menu">☰</button>
+    </header>
+
+    <main>
+        <section class="events-page">
+            <h1>Tous les événements</h1>
+
+            <!-- Filtres Flexbox -->
+            <div class="filters">
+                <select class="filter-select">
+                    <option>Toutes les catégories</option>
+                    <option>Conférences</option>
+                    <option>Ateliers</option>
+                    <option>Concerts</option>
+                </select>
+                <select class="filter-select">
+                    <option>Toutes les dates</option>
+                    <option>Cette semaine</option>
+                    <option>Ce mois</option>
+                    <option>Prochains mois</option>
+                </select>
+                <input type="text" placeholder="Rechercher..." class="search-input">
+            </div>
+
+            <!-- Grille d'événements CSS Grid -->
+            <div class="event-grid">
+                <article class="card">
+                    <img src="images/event1.jpg" alt="Atelier Interactif" class="card-img">
+                    <div class="card-body">
+                        <h3>Atelier Interactif</h3>
+                        <p>Date : 12 Mai 2026 | Casablanca</p>
+                        <p>Prix : 25€</p>
+                        <a href="event-details.html?id=1" class="btn-sm">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event2.jpg" alt="Conférence UI/UX" class="card-img">
+                    <div class="card-body">
+                        <h3>Conférence UI/UX</h3>
+                        <p>Date : 20 Juin 2026 | Paris</p>
+                        <p>Prix : Gratuit</p>
+                        <a href="event-details.html?id=2" class="btn-sm">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event1.jpg" alt="Networking Tech" class="card-img">
+                    <div class="card-body">
+                        <h3>Networking Tech</h3>
+                        <p>Date : 05 Juillet 2026 | Bordeaux</p>
+                        <p>Prix : 15€</p>
+                        <a href="event-details.html?id=3" class="btn-sm">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event2.jpg" alt="Concert Jazz" class="card-img">
+                    <div class="card-body">
+                        <h3>Concert Jazz</h3>
+                        <p>Date : 15 Août 2026 | Lyon</p>
+                        <p>Prix : 35€</p>
+                        <a href="event-details.html?id=4" class="btn-sm">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event4.jpg" alt="Formation Dev" class="card-img">
+                    <div class="card-body">
+                        <h3>Formation Développement</h3>
+                        <p>Date : 10 Septembre 2026 | Marseille</p>
+                        <p>Prix : 50€</p>
+                        <a href="event-details.html?id=5" class="btn-sm">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event5.jpg" alt="Expo Art" class="card-img">
+                    <div class="card-body">
+                        <h3>Exposition d'Art</h3>
+                        <p>Date : 22 Octobre 2026 | Toulouse</p>
+                        <p>Prix : 10€</p>
+                        <a href="event-details.html?id=6" class="btn-sm">Voir détails</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 EventSphere - Tous droits réservés</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
